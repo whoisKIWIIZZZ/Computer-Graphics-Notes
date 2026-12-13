@@ -132,7 +132,7 @@
 
   #e(20, "消隐、反走样：OpenGL")[
     ★ 深度测试默认 `GL_LESS`；★ 四类缓存分工：颜色、深度、模板、累积；
-    累积缓存取 $1/sqrt(n)$ 平均；线刷子宽 $w cos theta$，方刷子宽 $w(|cos theta| + |sin theta|)$；
+    累积缓存取 $1/n$ 平均（误差按 $1/sqrt(n)$ 下降）；线刷子宽 $w cos theta$，方刷子宽 $w(|cos theta| + |sin theta|)$；
     线帽与端点衔接。
   ]
 
